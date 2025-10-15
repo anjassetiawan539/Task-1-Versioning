@@ -16,7 +16,7 @@ Tugas ini merupakan implementasi dari materi **Git Workflow** yang mencakup dua 
    ![alt text](asset/image4.png)
    ![alt text](asset/image5.png)
    ![alt text](asset/image6.png)
-   ![alt text](asset/iamge7.png)
+   ![alt text](asset/image7.png)
    ![alt text](asset/image8.png)
 
 
