@@ -1,10 +1,11 @@
 # 📝 **LAPORAN IMPLEMENTASI GIT — FAST FORWARD & THREE WAY MERGE**  
-### 🧑‍💻 Nama: **Anjas Setiawan**  
+### 🧑‍💻 Nama: **Anjas**  
 ### 🏫 Universitas Amikom Yogyakarta
 
 ---
 
 ## 📌 Deskripsi Tugas
+## > Ini baris tambahan dari **branch develop**
 ## > Ini baris tambahan dari **branch main**
 Tugas ini merupakan implementasi dari materi **Git Workflow** yang mencakup dua skenario utama:
 
@@ -21,9 +22,13 @@ Tugas ini merupakan implementasi dari materi **Git Workflow** yang mencakup dua 
 
 
 ### - Pembuatan Branch Develop
-Setelah berada di branch `main`, saya membuat branch baru bernama `develop` untuk melakukan pengembangan. Awalnya saya mencoba checkout ke `develop`, namun branch tersebut belum ada sehingga muncul error. Kemudian saya membuatnya dengan perintah 
+Setelah berada di branch `main`, saya membuat branch baru bernama `develop`
 ![alt text](asset/image9.png)
 ![alt text](asset/image10.png)
 
-
+## **Three Way Merging = clone project dari repo di github (git clone) = continue branch Parent & Child**
+![alt text](asset/image11.png)
+![alt text](asset/image12.png)
+![alt text](asset/image13.png)
+![alt text](asset/image14.png)
 
