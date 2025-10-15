@@ -10,18 +10,21 @@ Tugas ini merupakan implementasi dari materi **Git Workflow** yang mencakup dua 
 
  ### - Fast Forward Merge
    ➝ Membuat repository baru menggunakan `git init`, membuat branch `main` dan `develop`, lalu melakukan perubahan dan penggabungan branch menggunakan metode **Fast Forward**.
-   ![alt text](image.png)
-   ![alt text](image2.png)
-   ![alt text](<Screenshot 2025-10-15 124929.png>)
-   ![alt text](<Screenshot 2025-10-15 125400.png>)
-   ![alt text](<Screenshot 2025-10-15 125537.png>)
-   ![alt text](<Screenshot 2025-10-15 130220.png>)
-   ![alt text](image.png)
+   ![alt text](asset/image1.png)
+   ![alt text](asset/image2.png)
    ![alt text](asset/image3.png)
+   ![alt text](asset/image4.png)
+   ![alt text](asset/image5.png)
+   ![alt text](asset/image6.png)
+   ![alt text](asset/iamge7.png)
+   ![alt text](asset/image8.png)
+
 
 ### - Pembuatan Branch Develop
-Setelah berada di branch `main`, saya membuat branch baru bernama `develop` untuk melakukan pengembangan. Awalnya saya mencoba checkout ke `develop`, namun branch tersebut belum ada sehingga muncul error. Kemudian saya membuatnya dengan perintah `git checkout -b develop`.
-![alt text](<Screenshot 2025-10-15 131350.png>)
+Setelah berada di branch `main`, saya membuat branch baru bernama `develop` untuk melakukan pengembangan. Awalnya saya mencoba checkout ke `develop`, namun branch tersebut belum ada sehingga muncul error. Kemudian saya membuatnya dengan perintah 
+![alt text](asset/image9.png)
+`git checkout -b develop`.
+
 ```bash
 $ git branch
 * main
@@ -32,5 +35,5 @@ error: pathspec 'develop' did not match any file(s) known to git
 $ git checkout -b develop
 Switched to a new branch 'develop'
 
-
+git
 
