@@ -1,5 +1,5 @@
 # 📝 **LAPORAN IMPLEMENTASI GIT — FAST FORWARD & THREE WAY MERGE**  
-### 🧑‍💻 Nama: **Anjas Setiawan**  
+### 🧑‍💻 Nama: **Anjas**  
 ### 🏫 Universitas Amikom Yogyakarta
 
 ---
@@ -21,6 +21,6 @@ Tugas ini merupakan implementasi dari materi **Git Workflow** yang mencakup dua 
 
 
 ### - Pembuatan Branch Develop
-Setelah berada di branch `main`, saya membuat branch baru bernama `develop` untuk melakukan pengembangan. Awalnya saya mencoba checkout ke `develop`, namun branch tersebut belum ada sehingga muncul error. Kemudian saya membuatnya dengan perintah 
+Setelah berada di branch `main`, saya membuat branch baru bernama `develop`
 ![alt text](asset/image9.png)
 ![alt text](asset/image10.png)
