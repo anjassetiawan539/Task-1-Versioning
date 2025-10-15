@@ -23,17 +23,4 @@ Tugas ini merupakan implementasi dari materi **Git Workflow** yang mencakup dua 
 ### - Pembuatan Branch Develop
 Setelah berada di branch `main`, saya membuat branch baru bernama `develop` untuk melakukan pengembangan. Awalnya saya mencoba checkout ke `develop`, namun branch tersebut belum ada sehingga muncul error. Kemudian saya membuatnya dengan perintah 
 ![alt text](asset/image9.png)
-`git checkout -b develop`.
-
-```bash
-$ git branch
-* main
-
-$ git checkout develop
-error: pathspec 'develop' did not match any file(s) known to git
-
-$ git checkout -b develop
-Switched to a new branch 'develop'
-
-git
-
+![alt text](asset/image10.png)
